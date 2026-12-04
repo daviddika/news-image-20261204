@@ -74,7 +74,6 @@ const { width, height } = inspectPng(bundled);
 
 const out = destination();
 mkdirSync(dirname(out), { recursive: true });
-chmodSync(dirname(out), 0o755);
 writeFileSync(out, bundled);
 chmodSync(out, 0o644);
 
